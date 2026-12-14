@@ -1,91 +1,96 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Joshua Argyle's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Joshua Argyle
+Computer Science student specializing in software development, game development, and full-stack applications.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="mailto:joshbudd33@gmail.com">joshbudd33@gmail.com</a>
+| <a href="https://www.linkedin.com/in/josh-argyle-6638451bb/">LinkedIn</a>
+| <a href="https://github.com/Joshua-Argyle">GitHub</a>
+| <a href="{{ '/resume.pdf' | relative_url }}">Download PDF</a>
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Pursuing a Bachelor's degree in Computer Science at Brigham Young University-Idaho and developing independent software and game projects.
 
-### Specialized in
+### Technical Skills
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Python, C#, Elixir, Kotlin, Android Studio, JavaScript, CSS, HTML, SQL, Unity, Blender.
 
+### Areas of Interest
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Software engineering, full-stack development, mobile application development, game development, and music technology.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`August 2023 - Present`
+__Brigham Young University-Idaho__
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Bachelor's degree in Computer Science (in progress)
 
-- Sizar
+## Work Experience
 
-`1667 - death`
-__Trinity College, Cambridge__
+`May 2025 - September 2025`
+__Yavapai County Government__, Prescott, AZ
 
-- Fellow
+*ITS Infrastructure Intern*
 
+- Surveyed county facilities using Ekahau to assess Wi-Fi coverage and signal performance.
+- Tested and troubleshot simulated access point placements using Ekahau.
+- Reduced the number of required access points, saving the county thousands of dollars and improving Wi-Fi coverage.
+- Updated and managed technology inventory in SNOW Assets.
+- Shadowed IT professionals on troubleshooting tasks throughout the county.
 
+`February 2023 - August 2024`
+__Nestlé__, Prescott, AZ
 
-## Awards
+*Vitamin Manufacturing Clerk*
 
-`2012`
-President, *Royal Society*, London, UK
+- Collected and organized important data for vitamin blends being manufactured.
 
-Associate, *French Academy of Science*, Paris, France
+## Leadership and Involvement
 
+`September 2025 - December 2025`
+__BYU-I Computing Society__
 
+*Full-Stack Development Contributor*
 
-## Publications
+- Integrated front-end web forms with a SQL database for a window installation company, ensuring measurements and material data were accurately captured.
+- Mapped HTML and JavaScript inputs to a structured database schema using DBeaver.
+- Collaborated in weekly team meetings to review full-stack architecture and navigate an existing codebase.
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+`January 2021 - December 2022`
+__Church Missionary Representative__
 
-### Journals
+- Taught gospel lessons and helped people find more meaning and happiness in their lives.
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+## Individual Projects
 
-`1669`
-Lectiones opticæ.
+`2026 - Present`
+__Instaacomp__ | Senior Capstone Project
 
-etc. etc. etc.
+*C#, MusicXML*
 
-### Patents
+- Developing a music arrangement application that parses MusicXML files to identify harmonic chord structures and rhythmic durations for automated piano accompaniment generation.
+- Implemented rule-based algorithms to recognize major, minor, dominant seventh, and diminished chords and determine their rhythmic durations.
+- Architected a modular, object-oriented style-transformation system using inheritance to generate accompaniment patterns in styles such as Jazz, Ragtime, and Bossa Nova.
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`2026 - Present`
+__Squirrel Know Squirrel?__ | Independent Game Development
 
+*Unity, C#, Blender, Tripo*
 
-## Occupation
+- Developing a multiplayer party game in Unity centered around predicting other players' preferences through interactive game-show challenges.
+- Designing modular gameplay systems featuring multiple game modes, scoring mechanics, player interactions, and randomized question selection.
+- Using AI-assisted 3D modeling with Tripo and refining, rigging, and developing facial blendshapes and animations in Blender for Unity integration.
 
-`1600`
-__Royal Mint__, London
+__Instrument Quiz App__
 
-- Warden
-- Minted coins
+*Kotlin, Jetpack Compose, Android Studio*
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Developed an educational app that quizzes users on orchestral instruments using audio samples and interactive UI elements.
+- Designed a responsive user interface using Jetpack Compose with dynamic state management to track scores and quiz progress.
+- Integrated asynchronous audio playback to let users trigger and compare instrument sounds through custom interactive components.
